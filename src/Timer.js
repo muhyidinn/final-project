@@ -92,7 +92,7 @@ function Timer() {
       }
 
       tick();
-    }, 10);
+    }, 1000);
 
     return () => clearInterval(interval);
   }, [settingsInfo]);
@@ -156,3 +156,4 @@ function Timer() {
 }
 
 export default Timer;
+
